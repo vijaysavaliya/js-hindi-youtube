@@ -4,6 +4,7 @@
   "description": "A code repo for javascript series at Chai aur code youtube channel",
   "main": "index.js",
   "scripts": {
+    "start": "nodemon 02_basics/04_Objects.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -17,5 +18,8 @@
   "bugs": {
     "url": "https://github.com/vijaysavaliya/js-hindi-youtube/issues"
   },
-  "homepage": "https://github.com/vijaysavaliya/js-hindi-youtube#readme"
+  "homepage": "https://github.com/vijaysavaliya/js-hindi-youtube#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
 }
